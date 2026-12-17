@@ -1,0 +1,39 @@
+{
+  "_comment": "Имитация ответа API Ozon (упрощённо). Содержит: 1) повтор уже загруженной продажи OZ-1001 — не должна задвоиться; 2) исправление задним числом: логистика по OZ-1002 изменилась 120 → 130 ₽; 3) возврат 1 шт. из продажи OZ-1001 от 08.12.",
+  "source": "ozon",
+  "period": {
+    "from": "2026-12-01",
+    "to": "2026-12-08"
+  },
+  "operations": [
+    {
+      "operation_id": "OZ-1001",
+      "type": "sale",
+      "date": "2026-12-05",
+      "offer_id": "OZ-A-111",
+      "qty": 2,
+      "price": 1500,
+      "commission": 300,
+      "logistics": 100,
+      "ads": 150
+    },
+    {
+      "operation_id": "OZ-1002",
+      "type": "sale",
+      "date": "2026-12-07",
+      "offer_id": "OZ-B-222",
+      "qty": 2,
+      "price": 1200,
+      "commission": 240,
+      "logistics": 130,
+      "ads": 80
+    },
+    {
+      "operation_id": "OZ-R-5001",
+      "type": "return",
+      "date": "2026-12-08",
+      "sale_operation_id": "OZ-1001",
+      "qty": 1
+    }
+  ]
+}

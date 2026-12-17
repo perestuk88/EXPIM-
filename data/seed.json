@@ -1,0 +1,95 @@
+{
+  "_comment": "Тестовые данные из задания EXPIM. Цены в рублях. Загружаются при первом запуске и по кнопке «Сбросить к тестовым данным».",
+  "marketplaces": [
+    {
+      "code": "ozon",
+      "name": "Ozon"
+    },
+    {
+      "code": "wb",
+      "name": "Wildberries"
+    }
+  ],
+  "products": [
+    {
+      "sku": "A-001",
+      "name": "Товар А",
+      "ids": {
+        "ozon": "OZ-A-111",
+        "wb": "WB-77701"
+      }
+    },
+    {
+      "sku": "B-001",
+      "name": "Товар Б",
+      "ids": {
+        "ozon": "OZ-B-222",
+        "wb": "WB-77702"
+      }
+    }
+  ],
+  "purchases": [
+    {
+      "date": "2026-12-01",
+      "product": "A-001",
+      "qty": 1,
+      "price": 800,
+      "external_id": "PO-1"
+    },
+    {
+      "date": "2026-12-03",
+      "product": "A-001",
+      "qty": 3,
+      "price": 1000,
+      "external_id": "PO-2"
+    },
+    {
+      "date": "2026-12-04",
+      "product": "B-001",
+      "qty": 5,
+      "price": 600,
+      "external_id": "PO-3"
+    }
+  ],
+  "sales": [
+    {
+      "date": "2026-12-05",
+      "marketplace": "ozon",
+      "product": "A-001",
+      "qty": 2,
+      "price": 1500,
+      "external_id": "OZ-1001",
+      "expenses": {
+        "commission": 300,
+        "logistics": 100,
+        "ads": 150
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "marketplace": "wb",
+      "product": "A-001",
+      "qty": 1,
+      "price": 1500,
+      "external_id": "WB-2001",
+      "expenses": {
+        "commission": 150,
+        "logistics": 50,
+        "ads": 100
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "marketplace": "ozon",
+      "product": "B-001",
+      "qty": 2,
+      "price": 1200,
+      "external_id": "OZ-1002",
+      "expenses": {
+        "commission": 240,
+        "logistics": 120,
+        "ads": 80
+      }
+    }
+  ]
+}
